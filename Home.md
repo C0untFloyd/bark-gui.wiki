@@ -52,12 +52,21 @@ exceeds the max for Bark generation, new lines will be created reusing the voice
 Clicking on the `Generate` Button will automatically detect if this is SSML input or just plain text.
 
 
+#### Swap Voice Tab
+
+WIP
+
+[[https://github.com/C0untFloyd/bark-gui/blob/main/docs/swapvoice.png|alt=Swap Voice Tab]]
 
 #### Clone Voice Tab
 
-It's possible to clone your voice, although results so far aren't good.
-Input a WAV Audio File with your sampled voice at the top. Below that, input your spoken
-words. The path and filename text can be adjusted as you like, the default is the path to
-the folder Bark is using for its voices. By clicking "Create" the process is started.
+WIP
 
 [[https://github.com/C0untFloyd/bark-gui/blob/main/docs/clonevoice.png|alt=Clone Voice Tab]]
+
+
+#### Settings Tab
+
+WIP
+
+[[https://github.com/C0untFloyd/bark-gui/blob/main/docs/settings.png|alt=Settings Tab]]
